@@ -19,5 +19,5 @@ Python · PyTorch · Ultralytics YOLOv8 · OpenCV · NumPy / pandas · Git
 English · Urdu · Pashto · Chinese (HSK 3)
 
 ### Contact
-📧 afaqahmad0877@gmail.com
-🎓 Open to PhD opportunities in computer vision (2027 entry)
+- 📧 afaqahmad0877@gmail.com
+- 🎓 Open to PhD opportunities in computer vision (2027 entry)
