@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Afaq Ahmad 👋
 
-<!--
-**Afaqahmad27/Afaqahmad27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc candidate in Computer Science at **Nanjing Normal University** (expected July 2027).
+I work on **robust object detection under low light**: how image enhancement interacts with detectors, and how to evaluate that fairly.
 
-Here are some ideas to get you started:
+### Research interests
+- Low-light image enhancement for machine perception
+- Robust object detection under challenging illumination
+- Efficient inference and edge deployment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current work
+**Low-light enhancement and object detection.** A controlled study of when learned low-light enhancement helps or hurts a modern detector, with attention to train/test consistency, multi-seed evaluation and reproducible experiment records.
+*Manuscript in preparation; code will be released after publication.*
+
+### Tools
+Python · PyTorch · Ultralytics YOLOv8 · OpenCV · NumPy / pandas · Git
+
+### Languages
+English · Urdu · Pashto · Chinese (HSK 3)
+
+### Contact
+📧 afaqahmad0877@gmail.com
+🎓 Open to PhD opportunities in computer vision (2027 entry)
